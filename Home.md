@@ -14,8 +14,8 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 
 ### 🧱 Architecture
 
-* Architecture Overview
-* Folder Structure & Conventions
+* [[Architecture Overview]]
+* [[Folder Structure & Conventions]]
 * Server Actions & Data Flow
 
 ### ⚙️ Getting Started
@@ -35,7 +35,7 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 
 ### 🖥️ UI & Layout System
 
-* Responsive Layout System
+* [[Responsive Layout System]]
 * Sidebar / Topbar / Drawer
 * UI Components (Button, Card, Table, etc.)
 * Dark Mode & Theme Customization

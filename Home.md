@@ -95,6 +95,10 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 * [[Cursor Prompt Library for SaaSKit]]
 * [[Cursor Rule]]
 
+### PRD
+
+* [[SaaSKit PRD]]
+
 ---
 
 Would you like me to turn this into a downloadable `.md` file for your Wiki homepage?

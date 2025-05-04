@@ -93,6 +93,7 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 ### AI Coding
 
 * [[Cursor Prompt Library for SaaSKit]]
+* [[Cursor Rule]]
 
 ---
 

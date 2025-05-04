@@ -99,6 +99,9 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 
 * [[SaaSKit PRD]]
 
+### Tech Document
+
+* [[SaaSKit Project Structure]]
 ---
 
 Would you like me to turn this into a downloadable `.md` file for your Wiki homepage?

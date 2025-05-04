@@ -90,6 +90,10 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 * How to Reset the Database
 * RLS Misconfigurations
 
+### AI Coding
+
+* [[Cursor Prompt Library for SaaSKit]]
+
 ---
 
 Would you like me to turn this into a downloadable `.md` file for your Wiki homepage?

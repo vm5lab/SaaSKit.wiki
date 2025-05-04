@@ -28,7 +28,7 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 
 ### 🔐 Authentication & Authorization
 
-* Supabase Auth Integration
+* [[Supabase Auth Integration]]
 * Role-Based Access Control (RBAC)
 * Middleware Route Protection
 * Supabase RLS Policies
@@ -56,7 +56,7 @@ Welcome to the **SaaSKit Documentation Wiki** — your guide to building modern 
 
 ### 🚀 Deployment & CI/CD
 
-* Deploying to Vercel
+* [[Deploying to Vercel]]
 * Setting Environment Variables
 * GitHub Integration (CI/CD Setup)
 * Staging vs Production
